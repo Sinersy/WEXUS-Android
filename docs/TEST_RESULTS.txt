@@ -1,0 +1,15 @@
+PASS WEXUS-Android.apk: 4 classes, 21 methods; DEX hash, code bounds, register indexes, invocation counts, branch targets
+PASS: protected adapter, auth/token rejection, actual SHA-256 for uploaded and reopened downloaded bytes, mismatch rejection, ZIP, CRUD, 25 requests.
+=== RUN   TestGateway
+2026/12/15 17:07:06 http: TLS handshake error from 127.0.0.1:38004: remote error: tls: bad certificate
+--- PASS: TestGateway (0.36s)
+PASS
+ok  	wexus-security	0.360s
+
+UI: Chromium navigation blocked by environment policy; Android/Radxa hardware test not performed.
+
+Repository packaging recheck:
+PASS python3 check_dex.py downloads/WEXUS-Android-v1.1.0-recovery.apk
+PASS node test_api.cjs (25 requests)
+PASS go test ./... (wexus-security)
+APK and financial workbook SHA-256 match the delivered v1.1.0/coursework bundle.
