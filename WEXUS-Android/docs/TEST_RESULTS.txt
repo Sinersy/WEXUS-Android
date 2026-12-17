@@ -1,0 +1,14 @@
+=== RUN   TestGateway
+2026/12/17 14:44:22 http: TLS handshake error from 127.0.0.1:53618: remote error: tls: bad certificate
+--- PASS: TestGateway (3.44s)
+=== RUN   TestResumableUpload
+--- PASS: TestResumableUpload (0.08s)
+PASS
+ok  	wexus-security	4.537s
+PASS: protected adapter, auth/token rejection, actual SHA-256 for uploaded and reopened downloaded bytes, mismatch rejection, ZIP, CRUD, 25 requests.
+PASS: native bridge contract, waiting/paused/resume/done, persisted status rendering, discard, token handoff (mock bridge).
+PASS: manual SHA-256 bridge local offline, authenticated remote, copy, mismatch, cancellation and errors.
+PASS: Java FileDigest empty, abc, multiblock, changed byte, missing stream.
+PASS: demo password hash independently verified against PBKDF2-HMAC-SHA256; ordinary hash-password rejects short password.
+PASS: Chromium Vue UI initial gate, wrong/correct password, manual SHA-256, logout, expiry (mock API).
+Go Linux ARM64 build successful. Android 1.2.0 APK and physical hardware acceptance not performed in this environment.
